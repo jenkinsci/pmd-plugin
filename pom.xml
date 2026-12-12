@@ -49,7 +49,7 @@
     <dependency>
       <groupId>net.sourceforge.pmd</groupId>
       <artifactId>pmd-core</artifactId>
-      <version>5.7.0</version>
+      <version>7.22.0</version>
       <exclusions>
         <exclusion>
           <groupId>com.ibm.icu</groupId>
